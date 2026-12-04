@@ -1,0 +1,102 @@
+site_name: Roguelike Deckbuilder Maker
+site_description: User manual for Roguelike Deckbuilder Maker, a Unity Editor toolkit for making roguelike deckbuilder games.
+site_url: https://hyunter777.github.io/roguelike-deckbuilder-maker-docs/
+repo_url: https://github.com/hyunter777/roguelike-deckbuilder-maker-docs
+edit_uri: ''
+copyright: Copyright © FlyCat
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+  - navigation.sections
+  - navigation.top
+  - navigation.footer
+  - search.suggest
+  - search.highlight
+  - content.code.copy
+  - content.tabs.link
+  palette:
+  - scheme: default
+    primary: deep purple
+    accent: amber
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark mode
+  - scheme: slate
+    primary: deep purple
+    accent: amber
+    toggle:
+      icon: material/weather-sunny
+      name: Switch to light mode
+plugins:
+- search:
+    lang: en
+- i18n:
+    docs_structure: folder
+    languages:
+    - locale: en
+      name: English
+      default: true
+      build: true
+markdown_extensions:
+- admonition
+- attr_list
+- md_in_html
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.tabbed:
+    alternate_style: true
+- toc:
+    permalink: true
+nav:
+- Introduction:
+  - Welcome: index.md
+  - Features: features.md
+  - Requirements: requirements.md
+- Getting started:
+  - Installation: getting-started/installation.md
+  - Sample project (Starlit Ledger): getting-started/sample-project.md
+  - Your first game: getting-started/first-game.md
+- Concepts:
+  - Project and content: concepts/project-and-content.md
+  - Run flow: concepts/run-flow.md
+  - Combat: concepts/combat.md
+  - Steps and triggers: concepts/steps-and-triggers.md
+  - Save and continue: concepts/save-and-continue.md
+- Editors:
+  - The Maker window: editors/maker-window.md
+  - Project Overview: editors/project-overview.md
+  - Content Browser: editors/content-browser.md
+  - Card Editor: editors/card-editor.md
+  - Status Editor: editors/status-editor.md
+  - Relic Editor: editors/relic-editor.md
+  - Potion Editor: editors/potion-editor.md
+  - Enemy Editor: editors/enemy-editor.md
+  - Encounter Editor: editors/encounter-editor.md
+  - Event Editor: editors/event-editor.md
+  - Hero Editor: editors/hero-editor.md
+  - Opening Boon Editor: editors/opening-boon-editor.md
+  - Challenge Tier Editor: editors/challenge-tier-editor.md
+  - Run Rules: editors/run-rules.md
+  - Art Library: editors/art-library.md
+  - Sound Library: editors/sound-library.md
+- Playtesting:
+  - Overview: playtesting/index.md
+  - Game Screen: playtesting/game-screen.md
+  - Play Preview: playtesting/play-preview.md
+  - Player Screen and the play scene: playtesting/player-screen.md
+- Extending:
+  - Custom rule modules (C#): extending/custom-rule-modules.md
+- Help:
+  - Help and FAQ: help/faq.md
+  - Release notes: release-notes.md
+  - Support and license: support-license.md
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+  nav:
+    not_found: warn
+    omitted_files: warn
