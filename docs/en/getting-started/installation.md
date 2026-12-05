@@ -2,7 +2,7 @@
 
 ## Before you start
 
-Use a Unity 6000.4 (or later) project with the Universal Render Pipeline. The **Universal 3D** template works. See [Requirements](../requirements.md).
+Use a Unity 6000.0.47f1 (or later) project with the Universal Render Pipeline. The **Universal 3D** template works. See [Requirements](../requirements.md).
 
 ## Import the package
 

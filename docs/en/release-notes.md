@@ -37,6 +37,6 @@ First release of the rebuilt Roguelike Deckbuilder Maker.
 
 ### Known limits
 
-- Tested only with Unity 6000.4.1f1 in the Windows Editor, with URP.
+- Tested only with Unity 6000.0.47f1 in the Windows Editor, with URP.
 - Built players (standalone, mobile, WebGL) and macOS are not tested.
 - The step editor does not yet show the fields a custom step declares; they use their defaults.

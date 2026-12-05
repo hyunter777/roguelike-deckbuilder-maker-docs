@@ -3,7 +3,7 @@
 ## Getting started
 
 **The Tools menu has no Roguelike Deckbuilder Maker entry.**
-Check the Console for compile errors. The package needs Unity 6000.4 or later, the Universal Render Pipeline, uGUI and the Input System package.
+Check the Console for compile errors. The package needs Unity 6000.0.47f1 or later, the Universal Render Pipeline, uGUI and the Input System package.
 
 **Where is my game stored?**
 In the game project asset you made with **New Project...** (or `Assets/StarlitLedger/StarlitLedger.asset` for the sample). Your own pictures and sounds go into library assets next to it.

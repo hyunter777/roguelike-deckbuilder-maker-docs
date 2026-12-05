@@ -2,7 +2,7 @@
 
 | Item | Requirement |
 |---|---|
-| Unity | 6000.4 or later. Tested with 6000.4.1f1. |
+| Unity | 6000.0.47f1 or later. Tested with 6000.0.47f1. |
 | Render pipeline | Universal Render Pipeline (URP). Built-in and HDRP are not tested. |
 | Packages | `com.unity.ugui` (includes TextMesh Pro) and `com.unity.inputsystem`. Both are in the Unity 6 URP templates. |
 | Editor platform | Tested in the Windows Editor. |
